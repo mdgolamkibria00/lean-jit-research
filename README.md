@@ -17,7 +17,8 @@ Lean and Just-in-Time (JIT) inventory management can reduce inventory costs, imp
 
 This study reviews academic literature and documented business cases to examine the trade-off between efficiency and resilience. The findings suggest that vulnerability does not result from low inventory alone; supplier concentration, long or uncertain lead times, limited sub-tier visibility and weak response capabilities also contribute. The paper proposes a contingency-based Resilient Lean Framework, combining lean operations with targeted buffers, supplier diversification, visibility and collaboration.
 
-**Keywords:** Lean Management, Just-in-Time (JIT), Inventory Management, Supply Chain Risk, Supply Chain Resilience
+## Keywords
+Lean Management, Just-in-Time (JIT), Inventory Management, Supply Chain Risk, Supply Chain Resilience
 
 ## Key takeaways
 
