@@ -1,17 +1,12 @@
 # Lean and Just-in-Time Inventory Management: Trade-offs between Efficiency and Risk in Modern Operations 
 
-A qualitative, literature-based study of how organisations can balance Lean and JIT benefits with supply chain risk and resilience.
-
-[Download the research paper (PDF)][Lean_JIT_Inventory Research Paper.pdf](https://github.com/user-attachments/files/36845868/Lean_JIT_Inventory.Research.Paper.pdf)
-
 
 ## Research information
 
 | Item | Details |
 |---|---|
 | Researcher | Md Golam Kibria |
-| Academic level | MBA, Operations Management |
-| Course code | OPN 507 |
+| Academic level | MBA |
 | Batch / Section | 263 / 6 |
 | Research method | Qualitative, literature-based |
 | Data source | Secondary sources only |
@@ -73,6 +68,9 @@ The study uses a qualitative, literature-based approach. It reviews peer-reviewe
 10. Conclusion
 11. References
 
-## Author
 
-Md Golam Kibria, MBA Student
+[Download the research paper (PDF)][Lean_JIT_Inventory Research Paper.pdf](https://github.com/user-attachments/files/36845868/Lean_JIT_Inventory.Research.Paper.pdf)
+
+
+## Author
+Md Golam Kibria | MBA Student | [LinkedIn](https://www.linkedin.com/in/mdkibria)
