@@ -69,6 +69,8 @@ The study uses a qualitative, literature-based approach. It reviews peer-reviewe
 11. References
 
 
+
+## Full paper
 [Download the research paper (PDF)][Lean_JIT_Inventory Research Paper.pdf](https://github.com/user-attachments/files/36845868/Lean_JIT_Inventory.Research.Paper.pdf)
 
 
